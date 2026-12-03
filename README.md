@@ -16,8 +16,7 @@ Chapter 4 (`report_for_chapter4.md`).
 > riskiest 22% of accounts, so all models are compared at the same review capacity instead of at their own 0.5 rule;
 > (2) surrogates are trained on the black box's **out-of-fold** decisions inside each training fold, with in-sample
 > decisions kept as a comparison; (3) the two stability settings from the pilot run (EBM `max_delta_step = 1.0`;
-> GOSDT threshold guessing without column elimination) are part of the configuration. Results go to
-> `results_<mode>_v2/`, so earlier results are left untouched.
+> GOSDT threshold guessing without column elimination) are part of the configuration..
 
 ## Research questions
 
